@@ -9,8 +9,8 @@ TIMELINE - Begin 3.22
 Week 1:
 * Python virtual environments
 * File I/O to read files containing world descriptions and potentially save the game.
-* Familiarize yourself with Python and the NLTK library
-* Complete introductory tutorials on tokenization, part-of-speech tagging, and syntactic parsing
+* NLTK library basics
+* Introductory tutorials on tokenization, part-of-speech tagging, and syntactic parsing
 * Look at regular expressions
 * Implement a simple script that uses NLTK to tokenize and tag a given text input
 * Set up the project directory and initialize a version control system
